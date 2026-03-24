@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaitanya Reddy - Portfolio</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Starfield/Particle Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">CR</span>
+                <span class="logo-text">Chaitanya Reddy</span>
+            </a>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="12322816%20General%20CV%20(1).pdf" download="Chaitanya_Reddy_Resume.pdf"
+                class="btn-outline download-cv">Download CV <i class="fas fa-download"
+                    style="margin-left: 5px;"></i></a>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-content reveal">
+                <div class="badge">Hi, I'm</div>
+                <h1 class="hero-title">Chaitanya Reddy</h1>
+                <h2 class="hero-subtitle">Aspiring Frontend<br>& <span class="text-glow">Full-Stack Developer</span>
+                </h2>
+                <p class="hero-desc">
+                    I am a passionate 3rd-year B.Tech student targeting the MERN stack. I enjoy building responsive,
+                    scalable, and user-friendly web applications, continuously improving my skills by building
+                    real-world projects.
+                </p>
+
+                <div class="hero-highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>B.Tech 3rd Year</span>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-layer-group"></i>
+                        <span>MERN Stack Focus</span>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-rocket"></i>
+                        <span>Real-World Projects</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-solid">View Projects</a>
+                    <a href="12322816%20General%20CV%20(1).pdf" download="Chaitanya_Reddy_Resume.pdf"
+                        class="btn-outline">Download CV <i class="fas fa-download" style="margin-left: 5px;"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="orb-container">
+                    <div class="orb"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <h2 class="section-title reveal">My <span class="text-glow">Skills</span></h2>
+            <div class="skills-grid">
+
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-laptop-code"></i> Core Programming</h3>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>REST API</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-database"></i> Database & Tools</h3>
+                    <div class="skill-tags">
+                        <span>MongoDB</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Postman</span>
+                        <span>VS Code</span>
+                        <span>Vercel</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <h3><i class="fas fa-lightbulb"></i> Core Concepts</h3>
+                    <div class="skill-tags">
+                        <span>Data Structures</span>
+                        <span>OOP</span>
+                        <span>DBMS</span>
+                        <span>Operating Systems</span>
+                        <span>Computer Networks</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills Section -->
+            <div class="soft-skills-container reveal tilt-card">
+                <div class="soft-skills-header">
+                    <div class="ss-icon-box"><i class="fas fa-users"></i></div>
+                    <h3>Soft Skills</h3>
+                </div>
+                <div class="soft-skills-grid">
+                    <div class="ss-card">
+                        <i class="far fa-lightbulb" style="font-size: 1.4rem;"></i>
+                        <span>Problem-<br>Solving</span>
+                    </div>
+                    <div class="ss-card">
+                        <i class="fas fa-user-friends" style="font-size: 1.2rem;"></i>
+                        <span>Team<br>Collaboration</span>
+                    </div>
+                    <div class="ss-card">
+                        <i class="far fa-comment-alt" style="font-size: 1.3rem;"></i>
+                        <span>Communication</span>
+                    </div>
+                    <div class="ss-card">
+                        <i class="far fa-clock" style="font-size: 1.3rem;"></i>
+                        <span>Time<br>Management</span>
+                    </div>
+                    <div class="ss-card">
+                        <i class="far fa-star" style="font-size: 1.3rem;"></i>
+                        <span>Leadership</span>
+                    </div>
+                    <div class="ss-card">
+                        <i class="fas fa-bolt" style="font-size: 1.4rem;"></i>
+                        <span>Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div style="text-align: center; margin-bottom: 3rem;" class="reveal">
+                <h2 class="section-title" style="margin-bottom: 0.5rem;">Featured <span class="text-glow">Projects</span></h2>
+                <p style="color: #9ca3af; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">A showcase of my recent full-stack applications and responsive frontend interfaces, demonstrating my expertise in the MERN stack and modern UI development.</p>
+            </div>
+
+            <!-- Separated YouTube Clone -->
+            <div class="featured-project-container" style="max-width: 1000px; margin: 0 auto 4rem auto;">
+                <div class="project-card reveal" style="border-color: rgba(239, 68, 68, 0.3); box-shadow: 0 10px 40px rgba(239, 68, 68, 0.08);">
+                    <div class="project-img-placeholder" style="height: 260px; background: linear-gradient(135deg, rgba(20, 20, 20, 1), rgba(239, 68, 68, 0.08));">
+                        <i class="fab fa-youtube" style="color: #ef4444; font-size: 5.5rem;"></i>
+                    </div>
+                    <div class="project-info" style="padding: 2.5rem;">
+                        <h3 style="font-size: 1.75rem; display: flex; align-items: center; gap: 1rem;">
+                            YouTube Clone 
+                            <span style="font-size: 0.85rem; background: rgba(239, 68, 68, 0.15); color: #ef4444; padding: 0.25rem 0.75rem; border-radius: 20px; border: 1px solid rgba(239, 68, 68, 0.3);">Highlighted</span>
+                        </h3>
+                        <p style="font-size: 1.1rem; margin-bottom: 2rem;">A highly responsive video sharing platform UI replicating core YouTube functionalities, including video playback, dynamic category filtering, and search.</p>
+                        <div class="project-tech" style="gap: 0.75rem; margin-bottom: 2rem;">
+                            <span style="background: rgba(239, 68, 68, 0.1); color: #ef4444; border-color: rgba(239, 68, 68, 0.2); font-size: 0.9rem; padding: 0.4rem 1rem;"><i class="fab fa-html5" style="margin-right: 5px;"></i>HTML</span>
+                            <span style="background: rgba(239, 68, 68, 0.1); color: #ef4444; border-color: rgba(239, 68, 68, 0.2); font-size: 0.9rem; padding: 0.4rem 1rem;"><i class="fab fa-css3-alt" style="margin-right: 5px;"></i>CSS</span>
+                            <span style="background: rgba(239, 68, 68, 0.1); color: #ef4444; border-color: rgba(239, 68, 68, 0.2); font-size: 0.9rem; padding: 0.4rem 1rem;"><i class="fab fa-react" style="margin-right: 5px;"></i>React.js</span>
+                            <span style="background: rgba(239, 68, 68, 0.1); color: #ef4444; border-color: rgba(239, 68, 68, 0.2); font-size: 0.9rem; padding: 0.4rem 1rem;"><i class="fas fa-palette" style="margin-right: 5px;"></i>Material UI</span>
+                            <span style="background: rgba(239, 68, 68, 0.1); color: #ef4444; border-color: rgba(239, 68, 68, 0.2); font-size: 0.9rem; padding: 0.4rem 1rem;"><i class="fas fa-cloud-download-alt" style="margin-right: 5px;"></i>RapidAPI</span>
+                            <span style="background: rgba(239, 68, 68, 0.1); color: #ef4444; border-color: rgba(239, 68, 68, 0.2); font-size: 0.9rem; padding: 0.4rem 1rem;"><i class="fas fa-video" style="margin-right: 5px;"></i>Video Playback</span>
+                        </div>
+                        <a href="https://github.com/ChaitanyaReddy51" target="_blank" class="project-link" style="color: #ef4444; font-size: 1.05rem;">View Project
+                            <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- Project Card 1 -->
+                <div class="project-card reveal">
+                    <div class="project-img-placeholder" style="padding: 0; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Airbnb Clone Preview" class="project-thumbnail">
+                    </div>
+                    <div class="project-info">
+                        <h3>Airbnb Clone</h3>
+                        <p>Built a full-stack Airbnb-like booking platform with user authentication, property management, and dynamic listings. Developed REST APIs and integrated MongoDB for scalable data handling with a responsive UI.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-html5" style="color: #E34F26; margin-right: 4px;"></i>HTML</span>
+                            <span><i class="fab fa-css3-alt" style="color: #1572B6; margin-right: 4px;"></i>CSS</span>
+                            <span><i class="fab fa-react" style="color: #61DAFB; margin-right: 4px;"></i>React.js</span>
+                            <span><i class="fab fa-node-js" style="color: #68A063; margin-right: 4px;"></i>Node.js</span>
+                            <span><i class="fas fa-server" style="color: #9CA3AF; margin-right: 4px;"></i>Express.js</span>
+                            <span><i class="fas fa-database" style="color: #4DB33D; margin-right: 4px;"></i>MongoDB</span>
+                            <span><i class="fas fa-network-wired" style="color: #9CA3AF; margin-right: 4px;"></i>REST API</span>
+                            <span><i class="fas fa-key" style="color: #FBBF24; margin-right: 4px;"></i>JWT Auth</span>
+                            <span><i class="fas fa-mobile-alt" style="color: #60A5FA; margin-right: 4px;"></i>Responsive UI</span>
+                        </div>
+                        <a href="https://github.com/ChaitanyaReddy51" target="_blank" class="project-link">View Project
+                            <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card reveal">
+                    <div class="project-img-placeholder" style="padding: 0; overflow: hidden;">
+                        <img src="https://plus.unsplash.com/premium_photo-1664392116172-814eee819397?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8b3lvJTIwcm9vbXN8ZW58MHx8MHx8fDA%3D" alt="OYO Rooms Clone Preview" class="project-thumbnail">
+                    </div>
+                    <div class="project-info">
+                        <h3>OYO Rooms Clone</h3>
+                        <p>Developed a responsive hotel booking interface with clean UI/UX and dynamic room listings. Focused on smooth navigation and interactive user experience.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-html5" style="color: #E34F26; margin-right: 4px;"></i>HTML</span>
+                            <span><i class="fab fa-css3-alt" style="color: #1572B6; margin-right: 4px;"></i>CSS</span>
+                            <span><i class="fab fa-js-square" style="color: #F7DF1E; margin-right: 4px;"></i>JavaScript</span>
+                            <span><i class="fab fa-react" style="color: #61DAFB; margin-right: 4px;"></i>React.js</span>
+                            <span><i class="fas fa-mobile-alt" style="color: #60A5FA; margin-right: 4px;"></i>Responsive Design</span>
+                            <span><i class="fas fa-paint-brush" style="color: #D946EF; margin-right: 4px;"></i>UI/UX</span>
+                        </div>
+                        <a href="https://github.com/ChaitanyaReddy51" target="_blank" class="project-link">View Project
+                            <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card reveal">
+                    <div class="project-img-placeholder" style="padding: 0; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1722937117724-4044158343df?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Learn to Earn Preview" class="project-thumbnail">
+                    </div>
+                    <div class="project-info">
+                        <h3>Learn to Earn Platform</h3>
+                        <p>Created a full-stack MERN platform where users can learn skills and earn rewards. Implemented authentication, dashboards, and structured backend APIs.</p>
+                        <div class="project-tech">
+                            <span><i class="fab fa-html5" style="color: #E34F26; margin-right: 4px;"></i>HTML</span>
+                            <span><i class="fab fa-css3-alt" style="color: #1572B6; margin-right: 4px;"></i>CSS</span>
+                            <span><i class="fab fa-react" style="color: #61DAFB; margin-right: 4px;"></i>React.js</span>
+                            <span><i class="fab fa-node-js" style="color: #68A063; margin-right: 4px;"></i>Node.js</span>
+                            <span><i class="fas fa-server" style="color: #9CA3AF; margin-right: 4px;"></i>Express.js</span>
+                            <span><i class="fas fa-database" style="color: #4DB33D; margin-right: 4px;"></i>MongoDB</span>
+                            <span><i class="fas fa-network-wired" style="color: #9CA3AF; margin-right: 4px;"></i>REST API</span>
+                            <span><i class="fas fa-key" style="color: #FBBF24; margin-right: 4px;"></i>JWT</span>
+                            <span><i class="fas fa-tachometer-alt" style="color: #F43F5E; margin-right: 4px;"></i>Dashboard</span>
+                        </div>
+                        <a href="https://github.com/ChaitanyaReddy51" target="_blank" class="project-link">View Project
+                            <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <section id="education" class="education section">
+            <div class="section-header-custom reveal">
+                <div class="section-badge">
+                    <i class="fas fa-book-open" style="margin-right: 4px;"></i> Learning Path
+                </div>
+                <h2 class="section-heading">Education</h2>
+                <p class="section-subtitle">Academic journey and professional certifications that shaped my expertise</p>
+            </div>
+            <div class="ed-ach-grid">
+                <!-- Left Column: Education -->
+                <div class="education-block reveal">
+                    <div class="timeline new-timeline">
+                        <!-- Current Degree -->
+                        <div class="timeline-item">
+                            <div class="timeline-icon"><img src="https://img.icons8.com/color/48/university.png"
+                                    alt="University" style="width: 24px; height: 24px;"></div>
+                            <div class="ed-card">
+                                <div class="ed-card-header">
+                                    <h4>Bachelor of Technology (B.Tech)</h4>
+                                    <span class="status-badge pursuing">Pursuing</span>
+                                </div>
+                                <p class="ed-card-sub">Computer Science Engineering</p>
+                                <div class="ed-card-meta">
+                                    <span><i class="far fa-calendar-alt"></i> 2023 - 2027</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Phagwara, Punjab</span>
+                                </div>
+                                <div class="ed-card-footer">
+                                    <span>Percentage:</span>
+                                    <span class="ed-score">6.68</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Junior College -->
+                        <div class="timeline-item">
+                            <div class="timeline-icon"><img src="https://img.icons8.com/color/48/books.png" alt="Books"
+                                    style="width: 24px; height: 24px;"></div>
+                            <div class="ed-card">
+                                <div class="ed-card-header">
+                                    <h4>Sri Chaitanya Junior College</h4>
+                                    <span class="status-badge completed">Completed</span>
+                                </div>
+                                <p class="ed-card-sub">Intermediate - MPC</p>
+                                <div class="ed-card-meta">
+                                    <span><i class="far fa-calendar-alt"></i> Jun 2021 - Mar 2023</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Kurnool, Andhra Pradesh</span>
+                                </div>
+                                <div class="ed-card-footer">
+                                    <span>Percentage:</span>
+                                    <span class="ed-score">70%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- High School -->
+                        <div class="timeline-item">
+                            <div class="timeline-icon"><img src="https://img.icons8.com/color/48/school.png"
+                                    alt="School" style="width: 24px; height: 24px;"></div>
+                            <div class="ed-card">
+                                <div class="ed-card-header">
+                                    <h4>Sri Lakshmi High School</h4>
+                                    <span class="status-badge completed">Completed</span>
+                                </div>
+                                <p class="ed-card-sub">Secondary Education</p>
+                                <div class="ed-card-meta">
+                                    <span><i class="far fa-calendar-alt"></i> Jun 2020 - Apr 2021</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Kurnool, Andhra Pradesh</span>
+                                </div>
+                                <div class="ed-card-footer">
+                                    <span>Percentage:</span>
+                                    <span class="ed-score">95%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Training & Achievements -->
+                <div class="achievements-block reveal">
+                    <h3 class="subsection-title"
+                        style="color: #fff; font-size: 1.5rem; margin: 0 0 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+                        <i class="fas fa-certificate"
+                            style="color: var(--accent-glow); background: rgba(59,130,246,0.1); padding: 0.75rem; border-radius: 10px;"></i>
+                        Certificates
+                    </h3>
+
+                    <!-- Certificate 1: Cloud Computing -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <h4 class="cert-title">Cloud Computing</h4>
+                            <span class="cert-badge">Professional</span>
+                        </div>
+                        <div class="cert-issuer">NPTEL</div>
+                        <div class="cert-date">Dec 2024</div>
+                    </div>
+
+
+
+                    <!-- Certificate 4: Responsive Web Design -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <h4 class="cert-title">Responsive Web Design</h4>
+                            <span class="cert-badge">Technical</span>
+                        </div>
+                        <div class="cert-issuer">freeCodeCamp</div>
+                        <div class="cert-date">Nov 2023</div>
+                    </div>
+
+                    <!-- Certificate 5: Cyber Safety -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <h4 class="cert-title">Cyber Safety</h4>
+                            <span class="cert-badge">Professional</span>
+                        </div>
+                        <div class="cert-issuer">Coursera</div>
+                        <div class="cert-date">Oct 2023</div>
+                    </div>
+
+                    <!-- Certificate 6: Digital Marketing -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <h4 class="cert-title">Digital Marketing</h4>
+                            <span class="cert-badge">Professional</span>
+                        </div>
+                        <div class="cert-issuer">Mind Luster</div>
+                        <div class="cert-date">Aug 2025</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="contact-header reveal">
+                <h2 class="section-title" style="margin-bottom: 0.5rem;">Get In <span class="text-glow">Touch</span>
+                </h2>
+                <p>Let's discuss opportunities, collaborations, or just have a tech conversation!</p>
+            </div>
+
+            <div class="contact-container reveal">
+
+                <!-- Left Column -->
+                <div class="contact-left">
+                    <h3>Contact Information</h3>
+                    <div class="contact-cards">
+                        <div class="contact-card" style="margin-bottom: 0;">
+                            <div class="icon"><i class="far fa-envelope"></i></div>
+                            <div class="info">
+                                <span>Email</span>
+                                <p>chaitanyareddy5114@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-card" style="margin-bottom: 0;">
+                            <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info">
+                                <span>Phone</span>
+                                <p>+91 8317583651</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info">
+                                <span>Location</span>
+                                <p>Kurnool, Andhra Pradesh 518004</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="connect-title">Connect With Me</h3>
+                    <div class="social-cards">
+                        <a href="https://github.com/ChaitanyaReddy51" target="_blank"
+                            class="contact-card social-card tilt-card">
+                            <div class="icon"><i class="fab fa-github"></i></div>
+                            <div class="info">
+                                <span>GitHub</span>
+                                <p>@ChaitanyaReddy51</p>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/chaitanyareddy51" target="_blank"
+                            class="contact-card social-card tilt-card">
+                            <div class="icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="info">
+                                <span>LinkedIn</span>
+                                <p>in/chaitanyareddy51</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="contact-right">
+                    <div class="form-card tilt-card">
+                        <h3>Send a Message</h3>
+                        <form class="contact-form new-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Name</label>
+                                    <input type="text" placeholder="Your full name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" placeholder="your.email@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Subject</label>
+                                <input type="text" placeholder="What's this about?" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea placeholder="Tell me about your project, opportunity, or just say hello!"
+                                    rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-solid form-btn btn-full"><i class="far fa-paper-plane"
+                                    style="margin-right: 8px;"></i> Send Message</button>
+                            <p class="form-footer-text">Or reach out directly via <a
+                                    href="mailto:chaitanyareddy5114@gmail.com"
+                                    style="text-decoration: underline;">email</a> for faster response</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Availability Banner -->
+            <div class="availability-banner reveal">
+                <div class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    <span style="color: #4ade80; font-weight: 600; font-size: 1.1rem;">Currently Available</span>
+                </div>
+                <p>Open to new opportunities in frontend engineering, full-stack MERN development, and innovative tech
+                    projects. Let's build something amazing together!</p>
+                <div class="banner-tags">
+                    <span class="tag green">Full-time positions</span>
+                    <span class="tag outline">Internships</span>
+                    <span class="tag outline">Freelance projects</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chaitanya Reddy. Built with HTML, CSS & JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
